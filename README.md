@@ -23,13 +23,13 @@ I am working towards constructing my own virtualized **home lab**. With custom b
 ### Certifications
 
 #### Completed
-* Comptia Security+ (SY0-801)
-* Comptia Network+ (N10-009)
-* Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
-* Microsoft Certified: Azure Fundamentals (AZ-900)
+* Comptia Security+ (`SY0-801`)
+* Comptia Network+ (`N10-009`)
+* Microsoft Certified: Security, Compliance, and Identity Fundamentals (`SC-900`)
+* Microsoft Certified: Azure Fundamentals (`AZ-900`)
 
 #### In Progress
-* Certified Ethical Hacker (312-50)
+* Certified Ethical Hacker (`312-50`)
 
 
 ### Projects
