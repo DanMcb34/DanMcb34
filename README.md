@@ -8,7 +8,7 @@ I've been interested in computers since I was old enough to read. Quickly becomi
 
 However, my focus shifted into cybersecurity when I had to build a log in system for one of my college projects. Security at college level was rarely mentioned but I took it a step further. Taking a deep dive into hashing algorithms and secure password designs. I thoroughly enjoyed making a hashing algorithm and believing it couldn't be cracked. This alone took me on a completely different path and I decided to seek out more. 
 
-Unfortunately when I looked for universities, none offered a full dedicated cybersecurity course. So I decided to stay home and study independently. This worked out for the best as I prefer teaching myself and going at my own pace. It also allowed me to continue my other hobbies like gym and volleyball. 2 years later and I've completed **4 globally recognised certificates**, built **2 years TryHackMe experience** and constructed **2 custom network devices**: a DHCP and a router. I consider myself a **Purple Team** as I want to both defend and attack.
+Unfortunately when I looked for universities, none offered a full dedicated cybersecurity course. So I decided to stay home and study independently. This worked out for the best as I prefer teaching myself and going at my own pace. It also allowed me to continue my other hobbies like gym and volleyball. 2 years later and I've completed **4 globally recognised certificates**, built **2 years TryHackMe experience** and constructed **2 custom network devices**: a DHCP and a router in **Golang**. I consider myself a **Purple Team** as I want to both defend and attack.
 
 ## Future Goals
 
