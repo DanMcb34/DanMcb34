@@ -33,11 +33,11 @@ I am working towards constructing my own virtualized **home lab**. With custom b
 
 
 ### Projects
-* [**Custom IPv4 Router (GO):**](./Router) with 64 packet vectorized batching, RFC 1812 header validation, 32 bit binary prefix trie (LPM), O(1) doubly linked NAT chains and security hardening.
+* [**Custom IPv4 Router (GO):**](../Router) with 64 packet vectorized batching, RFC 1812 header validation, 32 bit binary prefix trie (LPM), O(1) doubly linked NAT chains and security hardening.
 
-* [**Custom DHCP Server:**](./DHCP) RFC 2131/ 2132 compliant multi-subnet DHCPv4 server with TLV parsing, bitmap IP allocation, provisional offer reservations and MAC ownership anti-spoofing checks.
+* [**Custom DHCP Server:**](../DHCP) RFC 2131/ 2132 compliant multi-subnet DHCPv4 server with TLV parsing, bitmap IP allocation, provisional offer reservations and MAC ownership anti-spoofing checks.
 
-* [**TryHackMe Security Write-ups:**](./TryHackMe) Structured offensive security walkthroughs.
+* [**TryHackMe Security Write-ups:**](../TryHackMe) Structured offensive security walkthroughs.
 
 
 ## Contact Me
