@@ -41,5 +41,6 @@ I am working towards constructing my own virtualized **home lab**. With custom b
 
 
 ## Contact Me
-* **LinkedIn:** https://www.linkedin.com/in/daniel-mcbride-66a079218/
+* **LinkedIn:** [Daniel-Mcbride](https://www.linkedin.com/in/daniel-mcbride-66a079218/)
 * **Gmail:** danmcb34@gmail.com
+* **TryHackMe:** [Dan.Mcb](https://tryhackme.com/p/Dan.Mcb?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=c8878ac60274&utm_source=copy&share_date=2026-12-13&sharerId=677bdf33cdec0bcaba3f141e)
